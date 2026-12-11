@@ -1,0 +1,16 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Python (future Phase 3 AI Brain)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/

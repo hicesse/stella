@@ -1,6 +1,6 @@
 # Stella Architecture Blueprint
 
-This document captures the pre-implementation architecture, security boundaries, and crate budget for **Stella**.
+This document captures the pre-implementation architecture, security boundaries, and crate budget for **Stella**. For Cargo workflow and compilation rules, see [`docs/BUILD_RULES.md`](BUILD_RULES.md).
 
 ## 1. Core Design Principle: Decoupled Body & Brain
 

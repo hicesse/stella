@@ -2,8 +2,8 @@
 
 A lightweight, cross-distro Linux desktop companion built for modern **Wayland** and **X11** desktops, designed with a clean **Body + Brain** split so a small always-on mascot can later connect to an optional AI file-assistant sidecar.
 
-> **Status:** Architecture & Planning Complete (Pre-Phase 0 — no application source code yet).
-> Detailed design notes live in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+> **Status:** Phase 0 Complete — Minimal Rust display spike verified (`wlr-layer-shell` + `X11/XWayland` auto-detection).
+> Detailed design notes live in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) and Cargo workflow rules live in [`docs/BUILD_RULES.md`](docs/BUILD_RULES.md).
 
 ## Goals
 

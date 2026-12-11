@@ -1,0 +1,22 @@
+[package]
+name = "stella"
+version = "0.1.0"
+edition = "2024"
+description = "Lightweight cross-distro Linux desktop companion (Wayland/X11)"
+
+[dependencies]
+x11rb = { version = "0.13", default-features = false, features = ["xfixes", "shape"] }
+wayland-client = "0.31"
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+
+[profile.dev]
+opt-level = 0
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = "z"
+lto = "thin"
+codegen-units = 1
+strip = true
